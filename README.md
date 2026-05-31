@@ -155,7 +155,7 @@ The goal was to demonstrate full-stack competency — from data modeling to depl
 | **Database Schema** | Manual | Designed 7 models from scratch (Make → Model → Variant → Features) | Full ownership of data relationships; prevented poor normalization choices |
 | **Scoring Algorithm** | Manual + cursor | Wrote the weighted multi-criteria logic by hand; cursor filled in calculator functions | Logic is mine; helper functions generated consistently |
 | **API Routes & Endpoints** | cursor | Defined route structure; Copilot generated controller methods | 60% faster scaffolding, less boilerplate typing |
-| **React Components** | Copicursorlot | Manual form structure; cursor generated utility functions (formatCurrency, input rendering) | Consistent code style, no typos in repetitive JSX |
+| **React Components** | cursor | Manual form structure; cursor generated utility functions (formatCurrency, input rendering) | Consistent code style, no typos in repetitive JSX |
 | **Docker Setup** | cursor | Described the issue (running MSSQL in container); Claude suggested docker-compose layout | Saved 90min of trial-and-error networking |
 | **Seed Script** | cursor | Wrote base structure; Copilot generated car data insertion code | Consistent SQL insert statements, no manual data entry |
 
