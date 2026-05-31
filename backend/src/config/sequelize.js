@@ -1,0 +1,24 @@
+const { Sequelize } = require('sequelize');
+const config = require('./database');
+
+const env = process.env.NODE_ENV || 'development';
+const dbConfig = config[env];
+
+const sequelize = new Sequelize(
+  dbConfig.database,
+  dbConfig.username,
+  dbConfig.password,
+  {
+    host: dbConfig.host,
+    port: dbConfig.port,
+    dialect: dbConfig.dialect,
+    dialectOptions: {
+      ...dbConfig.dialectOptions,
+      server: dbConfig.host,
+    },
+    define: dbConfig.define,
+    logging: dbConfig.logging,
+  }
+);
+
+module.exports = sequelize;
